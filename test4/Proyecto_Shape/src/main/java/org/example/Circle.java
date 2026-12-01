@@ -1,4 +1,6 @@
 package org.example;
 
-public class Circle {
+public class Circle extends ShapeImpl {
+
+
 }
