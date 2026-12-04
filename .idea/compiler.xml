@@ -8,6 +8,7 @@
         <outputRelativeToContentRoot value="true" />
         <module name="SchoolApp" />
         <module name="test2" />
+        <module name="Mylist" />
         <module name="Calculadora2" />
         <module name="Clases" />
         <module name="Proyecto_Shape" />
